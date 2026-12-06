@@ -1,0 +1,157 @@
+{
+  "architecture": "GPT2LMHeadModel",
+  "parameters": 81912576,
+  "layers": 6,
+  "heads": 12,
+  "hidden_size": 768,
+  "vocabulary_size": 50257,
+  "context_limit": 1024,
+  "input_ids_shape": [
+    1,
+    64
+  ],
+  "token_embeddings_shape": [
+    1,
+    64,
+    768
+  ],
+  "position_embeddings_shape": [
+    1,
+    64,
+    768
+  ],
+  "final_hidden_shape": [
+    1,
+    64,
+    768
+  ],
+  "last_position_logits_shape": [
+    1,
+    1,
+    50257
+  ],
+  "lm_head_max_absolute_difference": 0.0,
+  "top_next_tokens": [
+    {
+      "token_id": 220,
+      "text": " ",
+      "probability": 0.9375258088111877
+    },
+    {
+      "token_id": 1849,
+      "text": " ",
+      "probability": 0.030252015218138695
+    },
+    {
+      "token_id": 198,
+      "text": "\n",
+      "probability": 0.004029138013720512
+    },
+    {
+      "token_id": 2602,
+      "text": "________",
+      "probability": 0.0030739889480173588
+    },
+    {
+      "token_id": 4841,
+      "text": "________________",
+      "probability": 0.0023451335728168488
+    }
+  ],
+  "prefill_cache": {
+    "cache_bytes": 2359296,
+    "cached_tokens": 64,
+    "layer_shapes": [
+      {
+        "key": [
+          1,
+          12,
+          64,
+          64
+        ],
+        "value": [
+          1,
+          12,
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "key": [
+          1,
+          12,
+          64,
+          64
+        ],
+        "value": [
+          1,
+          12,
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "key": [
+          1,
+          12,
+          64,
+          64
+        ],
+        "value": [
+          1,
+          12,
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "key": [
+          1,
+          12,
+          64,
+          64
+        ],
+        "value": [
+          1,
+          12,
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "key": [
+          1,
+          12,
+          64,
+          64
+        ],
+        "value": [
+          1,
+          12,
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "key": [
+          1,
+          12,
+          64,
+          64
+        ],
+        "value": [
+          1,
+          12,
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      }
+    ]
+  }
+}

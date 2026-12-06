@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "documents": 6,
+  "input_cases": 18,
+  "measured_generations": 108,
+  "paired_comparisons": 54,
+  "matching_pairs": 54,
+  "mismatching_pair_keys": [],
+  "cross_repeat_changed_case_modes": [],
+  "public_generate_checks": 6,
+  "source_hashes_verified": 4,
+  "scope": "Provenance, schedule, fixed workload, cache payload, and independently recalculated tables. Does not assess factual accuracy or independently retokenize source text."
+}

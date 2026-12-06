@@ -1,0 +1,38 @@
+[
+  {
+    "prefix_tokens": 64,
+    "use_cache": false,
+    "matches_generate": true,
+    "new_tokens": 32
+  },
+  {
+    "prefix_tokens": 64,
+    "use_cache": true,
+    "matches_generate": true,
+    "new_tokens": 32
+  },
+  {
+    "prefix_tokens": 128,
+    "use_cache": false,
+    "matches_generate": true,
+    "new_tokens": 32
+  },
+  {
+    "prefix_tokens": 128,
+    "use_cache": true,
+    "matches_generate": true,
+    "new_tokens": 32
+  },
+  {
+    "prefix_tokens": 256,
+    "use_cache": false,
+    "matches_generate": true,
+    "new_tokens": 32
+  },
+  {
+    "prefix_tokens": 256,
+    "use_cache": true,
+    "matches_generate": true,
+    "new_tokens": 32
+  }
+]

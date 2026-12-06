@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "dataset": {
+    "repository": "FiscalNote/billsum",
+    "revision": "3d8510441c06a3d9dfb32eb0d7f80151730bcc4f",
+    "split": "test",
+    "source_rows": 3269,
+    "dataset_url": "https://huggingface.co/datasets/FiscalNote/billsum/tree/3d8510441c06a3d9dfb32eb0d7f80151730bcc4f",
+    "original_project_url": "https://github.com/FiscalNote/BillSum",
+    "paper_url": "https://aclanthology.org/D19-5406/",
+    "citation": "Anastassia Kornilova and Vladimir Eidelman. 2019. BillSum: A Corpus for Automatic Summarization of US Legislation. Proceedings of the 2nd Workshop on New Frontiers in Summarization, pages 48–56.",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license_basis": "The pinned dataset card lists cc0-1.0 and identifies the US bills as collected from GovInfo under CC0-1.0. Only the US test split is used; ca_test is excluded.",
+    "files": {
+      "README.md": {
+        "sha256": "7cc81112330cbc28a3b0c86a34900d82e57b121d96e7d791f5baf94365de5dfe",
+        "url": "https://huggingface.co/datasets/FiscalNote/billsum/resolve/3d8510441c06a3d9dfb32eb0d7f80151730bcc4f/README.md"
+      },
+      "data/test-00000-of-00001.parquet": {
+        "sha256": "2733cb656a2a6fbff0fc012ca50bbf159615ff6451c0adb229884bbd474780b3",
+        "url": "https://huggingface.co/datasets/FiscalNote/billsum/resolve/3d8510441c06a3d9dfb32eb0d7f80151730bcc4f/data/test-00000-of-00001.parquet"
+      }
+    }
+  },
+  "selection": {
+    "rule": "First six rows in physical test-parquet order with at least 300 tokenizer tokens; no text normalization or outcome-based selection.",
+    "sample_size": 6,
+    "minimum_tokens": 300,
+    "rows_examined": 6,
+    "source_row_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "row_index_base": 0,
+    "source_row_sha256_fields": [
+      "summary",
+      "text",
+      "title"
+    ],
+    "hash_serialization": "UTF-8 JSON, sorted keys, ensure_ascii=False, separators=(',', ':'); text/title hashes use unchanged UTF-8 strings."
+  },
+  "tokenizer": {
+    "repository": "distilbert/distilgpt2",
+    "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+    "class": "GPT2TokenizerFast",
+    "add_special_tokens": false,
+    "truncation": false,
+    "source_files_sha256": {
+      "config.json": "4ec5947c1d59fee6212cdf3b0ec1a53eac02092554c5ff0a733488cbd2c64f3a",
+      "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+      "tokenizer_config.json": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f",
+      "vocab.json": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+    }
+  },
+  "workload": {
+    "purpose": "Fixed-length text continuation for inference latency and cache-storage measurement.",
+    "summaries_used_as_targets": false,
+    "data_role": "Workload sample only; not a supervised training or accuracy evaluation split.",
+    "representativeness": "Six deterministic historical legislative documents are a convenience workload, not representative of all business documents or user prompts."
+  },
+  "sample": {
+    "filename": "documents.jsonl",
+    "sha256": "4f9e6dbefaba174066f38b504f6e56b3fb3126c19fbf5034cec6315f02b591a5",
+    "documents": 6
+  },
+  "preparation_versions": {
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2",
+    "pyarrow": "26.0.1",
+    "huggingface_hub": "0.36.2"
+  }
+}
